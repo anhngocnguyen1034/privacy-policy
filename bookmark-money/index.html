@@ -51,18 +51,27 @@
 <p>BookmarkMoney is a personal finance tracker published by NNA Studio. This page explains what the app does with your data. By using the app you agree to the practices described here.</p>
 
 <div class="box">
-  <strong>Short version:</strong> BookmarkMoney has no account, no sign-in, no ads, no analytics and no server of our own. Everything you enter stays on your device. The app collects nothing and sends none of your data anywhere.
+  <strong>Short version:</strong> BookmarkMoney has no account, no sign-in, no ads and no server of our own. Everything you enter (amounts, notes, wallets, categories) stays on your device and is never sent anywhere. To fix crashes and see which screens are used, the app sends anonymous usage statistics and crash reports to Google Firebase.
 </div>
 
 <h2>Data we collect</h2>
 
-<p><strong>None.</strong> BookmarkMoney has no account, no sign-in, no analytics, no advertising, no crash-reporting SDK, no third-party tracking library and no server of our own. The app never sends your financial data anywhere.</p>
+<p>BookmarkMoney has no account, no sign-in, no advertising and no server of our own. <strong>Your financial data is never sent anywhere</strong>: amounts, notes, wallet, category and person names stay on your device.</p>
 
-<p>The only time the app goes online is when you open <strong>Settings &rarr; Privacy policy</strong>, which loads this page. Like any web page, it is served by GitHub Pages, which receives the usual technical request data (such as your IP address) needed to deliver it. This is why the app declares the <code>INTERNET</code> permission.</p>
+<p>The app uses two Google Firebase services, provided by Google LLC:</p>
+
+<ul>
+  <li><strong>Firebase Analytics</strong>: anonymous usage statistics, such as which screens are opened, how often the app is used, the app version, device model, Android version, language and approximate country. It uses a random app-instance ID, not your name, email or the advertising ID (the app removes the advertising ID permission).</li>
+  <li><strong>Firebase Crashlytics</strong>: when the app crashes, a crash report with the technical stack trace, device model, Android version and app version, so we can fix the bug.</li>
+</ul>
+
+<p>This data is sent encrypted (HTTPS), used only to improve the app, never sold and never used for advertising. Google processes it under the <a href="https://firebase.google.com/support/privacy">Firebase privacy terms</a>. Analytics data is kept for up to 14 months; crash reports for up to 90 days.</p>
+
+<p>The app also goes online when you open <strong>Settings &rarr; Privacy policy</strong>, which loads this page from GitHub Pages; GitHub receives the usual technical request data (such as your IP address) needed to deliver it.</p>
 
 <h2>Data you create</h2>
 
-<p>Everything you enter (wallets, transactions, categories, budgets, debts, recurring entries, events, saving goals, notes, attached photos and settings) is stored only in a private database inside the app&#x27;s own storage area on your device. No one else, including us, can read it.</p>
+<p>Everything you enter (wallets, transactions, categories, budgets, debts, recurring entries, events, saving goals, notes and settings) is stored only in a private database inside the app&#x27;s own storage area on your device. No one else, including us, can read it.</p>
 
 <ul>
   <li>Deleting the app removes that database and everything in it.</li>
@@ -79,7 +88,7 @@
   <li><strong>Notifications</strong> (<code>POST_NOTIFICATIONS</code>): daily entry reminders, bill reminders and budget alerts.</li>
   <li><strong>Biometrics</strong> (<code>USE_BIOMETRIC</code>, <code>USE_FINGERPRINT</code>): optional fingerprint or face unlock for the app lock.</li>
   <li><strong>Background scheduling</strong> (<code>WAKE_LOCK</code>, <code>RECEIVE_BOOT_COMPLETED</code>, <code>FOREGROUND_SERVICE</code>, <code>ACCESS_NETWORK_STATE</code>): required by Android&#x27;s WorkManager, which runs the scheduled jobs for recurring transactions and reminders on your device.</li>
-  <li><strong>Internet</strong> (<code>INTERNET</code>): only to show this privacy policy page in Settings.</li>
+  <li><strong>Internet</strong> (<code>INTERNET</code>): to send the anonymous statistics and crash reports described above, and to show this privacy policy page in Settings.</li>
 </ul>
 
 <p>The app does not ask for location, contacts, SMS, the microphone or access to your whole photo library, and does not use the advertising ID.</p>
@@ -90,7 +99,7 @@
 
 <h2>Children</h2>
 
-<p>The app is not directed at children and collects no data from anyone, of any age.</p>
+<p>The app is not directed at children under 13 and does not knowingly collect any personal information from them.</p>
 
 <h2>Changes to this policy</h2>
 
@@ -111,18 +120,27 @@
 <p>BookmarkMoney là ứng dụng quản lý chi tiêu cá nhân do NNA Studio phát hành. Trang này giải thích ứng dụng làm gì với dữ liệu của bạn. Khi dùng ứng dụng, bạn đồng ý với các điều được mô tả ở đây.</p>
 
 <div class="box">
-  <strong>Tóm tắt:</strong> BookmarkMoney không có tài khoản, không đăng nhập, không quảng cáo, không thống kê và không có máy chủ riêng. Mọi thứ bạn nhập chỉ nằm trên máy bạn. Ứng dụng không thu thập và không gửi dữ liệu của bạn đi đâu cả.
+  <strong>Tóm tắt:</strong> BookmarkMoney không có tài khoản, không đăng nhập, không quảng cáo và không có máy chủ riêng. Mọi thứ bạn nhập (số tiền, ghi chú, ví, nhóm) chỉ nằm trên máy bạn và không bao giờ được gửi đi. Để sửa lỗi và biết màn hình nào được dùng, ứng dụng gửi số liệu sử dụng ẩn danh và báo cáo lỗi tới Google Firebase.
 </div>
 
 <h2>Dữ liệu chúng tôi thu thập</h2>
 
-<p><strong>Không có.</strong> Ứng dụng không có tài khoản, không đăng nhập, không thống kê, không quảng cáo, không SDK báo lỗi, không thư viện theo dõi của bên thứ ba và không có máy chủ riêng. Ứng dụng không bao giờ gửi dữ liệu tài chính của bạn đi đâu.</p>
+<p>Ứng dụng không có tài khoản, không đăng nhập, không quảng cáo và không có máy chủ riêng. <strong>Dữ liệu tài chính của bạn không bao giờ được gửi đi</strong>: số tiền, ghi chú, tên ví, tên nhóm, tên người đều chỉ nằm trên máy bạn.</p>
 
-<p>Ứng dụng chỉ dùng mạng khi bạn mở <strong>Cài đặt &rarr; Chính sách bảo mật</strong> để tải trang này. Như mọi trang web, trang được GitHub Pages phục vụ và GitHub nhận các thông tin kỹ thuật thông thường của yêu cầu (như địa chỉ IP) để hiển thị trang. Đó là lý do ứng dụng khai báo quyền <code>INTERNET</code>.</p>
+<p>Ứng dụng dùng hai dịch vụ Google Firebase do Google LLC cung cấp:</p>
+
+<ul>
+  <li><strong>Firebase Analytics</strong>: số liệu sử dụng ẩn danh, như màn hình nào được mở, tần suất dùng ứng dụng, phiên bản ứng dụng, dòng máy, phiên bản Android, ngôn ngữ và quốc gia ước tính. Dịch vụ dùng một mã ngẫu nhiên cho mỗi bản cài đặt, không dùng tên, email hay mã nhận dạng quảng cáo (ứng dụng đã gỡ quyền mã quảng cáo).</li>
+  <li><strong>Firebase Crashlytics</strong>: khi ứng dụng bị lỗi đóng đột ngột, một báo cáo lỗi gồm vết lỗi kỹ thuật, dòng máy, phiên bản Android và phiên bản ứng dụng, để chúng tôi sửa lỗi.</li>
+</ul>
+
+<p>Dữ liệu này được gửi có mã hóa (HTTPS), chỉ dùng để cải thiện ứng dụng, không bán và không dùng cho quảng cáo. Google xử lý theo <a href="https://firebase.google.com/support/privacy">điều khoản quyền riêng tư của Firebase</a>. Số liệu thống kê được giữ tối đa 14 tháng; báo cáo lỗi tối đa 90 ngày.</p>
+
+<p>Ứng dụng cũng dùng mạng khi bạn mở <strong>Cài đặt &rarr; Chính sách bảo mật</strong> để tải trang này từ GitHub Pages; GitHub nhận các thông tin kỹ thuật thông thường của yêu cầu (như địa chỉ IP) để hiển thị trang.</p>
 
 <h2>Dữ liệu bạn tạo ra</h2>
 
-<p>Toàn bộ những gì bạn nhập (ví, giao dịch, nhóm, ngân sách, khoản nợ, giao dịch định kỳ, sự kiện, mục tiêu tiết kiệm, ghi chú, ảnh đính kèm và cài đặt) chỉ nằm trong cơ sở dữ liệu riêng của ứng dụng trên máy bạn. Không ai khác, kể cả chúng tôi, đọc được.</p>
+<p>Toàn bộ những gì bạn nhập (ví, giao dịch, nhóm, ngân sách, khoản nợ, giao dịch định kỳ, sự kiện, mục tiêu tiết kiệm, ghi chú và cài đặt) chỉ nằm trong cơ sở dữ liệu riêng của ứng dụng trên máy bạn. Không ai khác, kể cả chúng tôi, đọc được.</p>
 
 <ul>
   <li>Gỡ ứng dụng sẽ xóa luôn cơ sở dữ liệu đó và mọi thứ bên trong.</li>
@@ -139,7 +157,7 @@
   <li><strong>Thông báo</strong> (<code>POST_NOTIFICATIONS</code>): nhắc ghi chép hằng ngày, nhắc hóa đơn, cảnh báo vượt ngân sách.</li>
   <li><strong>Sinh trắc học</strong> (<code>USE_BIOMETRIC</code>, <code>USE_FINGERPRINT</code>): mở khóa ứng dụng bằng vân tay hoặc khuôn mặt (tùy chọn).</li>
   <li><strong>Chạy nền theo lịch</strong> (<code>WAKE_LOCK</code>, <code>RECEIVE_BOOT_COMPLETED</code>, <code>FOREGROUND_SERVICE</code>, <code>ACCESS_NETWORK_STATE</code>): WorkManager của Android cần để chạy các tác vụ hẹn giờ (giao dịch định kỳ, nhắc nhở) ngay trên máy bạn.</li>
-  <li><strong>Internet</strong> (<code>INTERNET</code>): chỉ để hiển thị trang chính sách bảo mật trong Cài đặt.</li>
+  <li><strong>Internet</strong> (<code>INTERNET</code>): để gửi số liệu ẩn danh và báo cáo lỗi nêu trên, và để hiển thị trang chính sách bảo mật trong Cài đặt.</li>
 </ul>
 
 <p>Ứng dụng không xin quyền vị trí, danh bạ, SMS, micro hay quyền đọc toàn bộ thư viện ảnh, và không dùng mã nhận dạng quảng cáo.</p>
@@ -150,7 +168,7 @@
 
 <h2>Trẻ em</h2>
 
-<p>Ứng dụng không hướng đến trẻ em và không thu thập dữ liệu của bất kỳ ai, ở bất kỳ độ tuổi nào.</p>
+<p>Ứng dụng không hướng đến trẻ em dưới 13 tuổi và không cố ý thu thập thông tin cá nhân nào của trẻ em.</p>
 
 <h2>Thay đổi chính sách</h2>
 
